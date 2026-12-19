@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.bin
+*.iso
+SLUS_215.03*
+__pycache__/
+*.pyc
